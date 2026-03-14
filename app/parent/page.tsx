@@ -135,7 +135,7 @@ export default function KidHomePage() {
           </button>
           
           <button 
-            onClick={() => router.push('/quest')}
+            onClick={() => router.push('/quest/parent')}
             className="flex flex-col items-center py-2 px-4"
           >
             <div className="w-6 h-6 mb-1">
